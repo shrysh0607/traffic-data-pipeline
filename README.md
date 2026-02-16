@@ -21,7 +21,7 @@ This project demonstrates a complete modern-data-stack solution integrating API 
 3. Snowflake --> Stores & processes data across 3 layers
 4. Snowsight --> Final analysis and dashboards
 
-**TECH STACK**
+**TECH STACK:**
 
 _Languages & Libraries_
 
@@ -49,7 +49,7 @@ _Architecture_
 
 Medallion Architecture (Bronze, Silver, Gold)
 
-**FEATURES**
+**FEATURES:**
 
 1. Automated Data Pipeline orchestrated using Airflow
 2. Real-time API ingestion from TomTom Traffic Flow API
@@ -61,7 +61,7 @@ Medallion Architecture (Bronze, Silver, Gold)
 8. Incremental Loads
 9. Error handling, retry logic, data validation
 
-**PROJECT STRUCTURE**
+**PROJECT STRUCTURE:**
 
 <img width="691" height="339" alt="image" src="https://github.com/user-attachments/assets/9e280c96-4382-405f-b8c9-ecef23c14f63" />
 
