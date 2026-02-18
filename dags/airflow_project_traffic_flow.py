@@ -13,6 +13,7 @@ if str(AIRFLOW_HOME)not in sys.path:
 from scripts.bronze_layer import run_bronze_ingestion
 from scripts.silver_layer import run_silver_transform
 from scripts.gold_layer import run_gold_aggregation
+from scripts.load_gold_to_snowflake import load_gold_to_snowflake
 
 default_args = {
     "owner": "airflow",
@@ -41,5 +42,9 @@ with DAG(
         task_id = "gold_aggregate",
         python_callable=run_gold_aggregation,
     )
+    snowflake = PythonOperator(
+        task_id = "snowflake_connection",
+        python_callable=load_gold_to_snowflake,
+    )
     
-    bronze >> silver >> gold
+    bronze >> silver >> gold >> snowflake
